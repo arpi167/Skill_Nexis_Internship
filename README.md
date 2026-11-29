@@ -12,6 +12,15 @@ Skill_Nexis_Internship/
 │   └── Portfolio/
 │       ├── index.html
 │       └── style.css
+├── Week-02/
+│   ├── Interactive-Image-Gallery/
+│   │   ├── index.html
+│   │   ├── script.js
+│   │   └── style.css
+│   └── Digital-Clock/
+│       ├── index.html
+│       ├── script.js
+│       └── style.css
 │
 └── README.md
 ```

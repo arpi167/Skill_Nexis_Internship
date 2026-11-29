@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore a collection of travel photographs in an interactive image gallery."
+    />
+    <title>Wander Gallery | Week 2</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">WEEK 02 · ACTIVITY 01</p>
+        <h1>Wander<span>Gallery</span></h1>
+        <p class="intro">
+          A little collection of places that make you want to take the long way
+          home.
+        </p>
+      </header>
+
+      <section class="gallery-section" aria-label="Travel photo gallery">
+        <div class="section-heading">
+          <h2>Places to pause</h2>
+          <p>8 photographs <span aria-hidden="true">·</span> Select a photo to explore</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button
+            class="gallery-item"
+            type="button"
+            aria-label="Open photo: The Dolomites"
+            data-full="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+            data-caption="The Dolomites, Italy"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Snow-covered mountain peaks beneath a starry night sky"
+              loading="lazy"
+            />
+            <span class="image-caption">The Dolomites, Italy</span>
+          </button>
+          <button
+            class="gallery-item"
+            type="button"
+            aria-label="Open photo: The ocean at dusk"
+            data-full="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+            data-caption="The ocean at dusk"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Gentle ocean waves rolling toward the shore"
+              loading="lazy"
+            />
+            <span class="image-caption">The ocean at dusk</span>
+          </button>
+          <button
+            class="gallery-item"
+            type="button"
+            aria-label="Open photo: A quiet forest"
+            data-full="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+            data-caption="A quiet forest"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Sunlight filtering through a green forest"
+              loading="lazy"
+            />
+            <span class="image-caption">A quiet forest</span>
+          </button>
+          <button
+            class="gallery-item"
+            type="button"
+            aria-label="Open photo: The winding road"
+            data-full="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+            data-caption="The winding road"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="A dramatic mountain range rising into the clouds"
+              loading="lazy"
+            />
+            <span class="image-caption">The winding road</span>
+          </button>
+          <button
+            class="gallery-item"
+            type="button"
+            aria-label="Open photo: Desert silence"
+            data-full="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+            data-caption="Desert silence"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Warm light falling across rolling desert dunes"
+              loading="lazy"
+            />
+            <span class="image-caption">Desert silence</span>
+          </button>
+          <button
+            class="gallery-item"
+            type="button"
+            aria-label="Open photo: Into the blue"
+            data-full="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+            data-caption="Into the blue"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Blue water with a small wave breaking"
+              loading="lazy"
+            />
+            <span class="image-caption">Into the blue</span>
+          </button>
+          <button
+            class="gallery-item"
+            type="button"
+            aria-label="Open photo: Mountain morning"
+            data-full="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+            data-caption="Mountain morning"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Mountain peaks glowing in the early morning light"
+              loading="lazy"
+            />
+            <span class="image-caption">Mountain morning</span>
+          </button>
+          <button
+            class="gallery-item"
+            type="button"
+            aria-label="Open photo: The last light"
+            data-full="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+            data-caption="The last light"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="A peaceful mountain lake reflecting the evening sky"
+              loading="lazy"
+            />
+            <span class="image-caption">The last light</span>
+          </button>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span>WEEK 02 <span aria-hidden="true">/</span> CSS + JAVASCRIPT</span>
+        <span>MADE FOR THE MOMENT</span>
+      </footer>
+    </main>
+
+    <dialog class="lightbox" aria-label="Expanded photo">
+      <button class="lightbox-close" type="button" aria-label="Close photo">
+        &times;
+      </button>
+      <button
+        class="lightbox-arrow lightbox-previous"
+        type="button"
+        aria-label="Previous photo"
+      >
+        &#8592;
+      </button>
+      <figure class="lightbox-figure">
+        <img class="lightbox-image" src="" alt="" />
+        <figcaption class="lightbox-caption"></figcaption>
+      </figure>
+      <button
+        class="lightbox-arrow lightbox-next"
+        type="button"
+        aria-label="Next photo"
+      >
+        &#8594;
+      </button>
+      <p class="lightbox-hint">Use your arrow keys to browse <span aria-hidden="true">·</span> Esc to close</p>
+    </dialog>
+  </body>
+</html>

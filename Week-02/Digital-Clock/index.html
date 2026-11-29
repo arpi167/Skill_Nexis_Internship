@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A live digital clock and a countdown to the next New Year."
+    />
+    <title>Little Moments | Week 2</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="clock-card">
+      <p class="eyebrow">WEEK 02 · ACTIVITY 02</p>
+      <div class="clock-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="25" r="16.5" />
+          <path d="M24 15v10l6.5 4M18 3h12M24 3v5" />
+          <path d="m36.5 12.5 3-3" />
+        </svg>
+      </div>
+      <h1>Little moments<span>.</span></h1>
+      <p class="subtitle">A reminder that right now is a good place to be.</p>
+
+      <section class="time-section" aria-label="Current local time">
+        <p class="section-label">YOUR LOCAL TIME</p>
+        <time class="clock-time" id="clock" aria-label="Current local time">
+          --:--:--
+        </time>
+        <p class="clock-date" id="date">Loading date…</p>
+      </section>
+
+      <section class="countdown-section" aria-label="Countdown to New Year">
+        <div class="countdown-heading">
+          <span class="sparkle" aria-hidden="true">✳</span>
+          <h2>Next year is in</h2>
+          <span class="sparkle" aria-hidden="true">✳</span>
+        </div>
+        <div class="countdown" aria-live="off">
+          <div class="countdown-unit">
+            <span class="countdown-value" id="days">---</span>
+            <span class="countdown-label">DAYS</span>
+          </div>
+          <span class="countdown-separator" aria-hidden="true">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="hours">--</span>
+            <span class="countdown-label">HOURS</span>
+          </div>
+          <span class="countdown-separator" aria-hidden="true">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="minutes">--</span>
+            <span class="countdown-label">MINUTES</span>
+          </div>
+          <span class="countdown-separator" aria-hidden="true">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="seconds">--</span>
+            <span class="countdown-label">SECONDS</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="card-footer">
+        <span>CSS + BASIC JAVASCRIPT</span>
+        <span class="footer-dot" aria-hidden="true">✦</span>
+        <span>MAKE TODAY COUNT</span>
+      </footer>
+    </main>
+  </body>
+</html>
