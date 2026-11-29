@@ -29,6 +29,23 @@ The three independent Week 2 projects are:
 Learning outcome: practice backend logic, database integration, and API
 development for real-world applications.
 
+### Week 03 - Full Stack Integration
+
+Topics include connecting React to Express with Fetch, protected routes with
+React Router and Context API, form validation, and image uploads with Multer.
+
+The three independent Week 3 projects are:
+
+- [Full Stack To-Do Application](./Week-03/Full-Stack-To-Do-Application/README.md)
+  - copies the Week 2 To-Do API, then connects authenticated task CRUD to React.
+- [Image Upload Feature](./Week-03/Image-Upload-Feature/README.md) - image
+  preview and gallery backed by a Multer upload endpoint.
+- [Task Manager Application](./Week-03/Task-Manager-Application/README.md) -
+  authenticated task tracking with status, priority, due-date, and search filters.
+
+Learning outcome: gain end-to-end experience connecting a React frontend,
+Express APIs, and MongoDB.
+
 ## Repository Structure
 
 ```text
@@ -42,6 +59,16 @@ Skill_Nexis_Internship/
 │   ├── To-Do-List-REST-API/
 │   ├── User-Authentication-API/
 │   └── Notes-App-Backend/
+├── Week-03/
+│   ├── Full-Stack-To-Do-Application/
+│   │   ├── client/
+│   │   └── server/
+│   ├── Image-Upload-Feature/
+│   │   ├── client/
+│   │   └── server/
+│   └── Task-Manager-Application/
+│       ├── client/
+│       └── server/
 │
 └── README.md
 ```
