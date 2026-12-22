@@ -46,6 +46,20 @@ The three independent Week 3 projects are:
 Learning outcome: gain end-to-end experience connecting a React frontend,
 Express APIs, and MongoDB.
 
+### Week 04 - Project Management Dashboard
+
+TaskFlow is a full-stack MERN project management dashboard featuring JWT
+authentication, project and task management, a drag-and-drop Kanban board,
+deadline calendar, team workload views, activity tracking, and database-backed
+analytics.
+
+- [Project Management Dashboard](./Week-04/Project-Management-Dashboard/README.md)
+  - setup instructions, API overview, architecture, testing, and deployment.
+
+Learning outcome: build a modular full-stack application with authentication,
+role-aware access, interactive data visualization, and cloud deployment
+preparation.
+
 ## Repository Structure
 
 ```text
@@ -66,7 +80,11 @@ Skill_Nexis_Internship/
 │   ├── Image-Upload-Feature/
 │   │   ├── client/
 │   │   └── server/
-│   └── Task-Manager-Application/
+│   ├── Task-Manager-Application/
+│   │   ├── client/
+│   │   └── server/
+├── Week-04/
+│   └── Project-Management-Dashboard/
 │       ├── client/
 │       └── server/
 │
