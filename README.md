@@ -12,6 +12,18 @@ completed during my Skill Nexis internship.
 
 ## Full Stack Web Development (MERN)
 
+### Week 01 - Frontend Fundamentals
+
+Week 1 covers foundational HTML, CSS, and React component development.
+
+- [Portfolio](./Week-01/Portfolio/index.html) - a responsive HTML and CSS
+  portfolio page.
+- [React Components](./Week-01/React-Components/) - a Vite and React practice
+  app demonstrating reusable components, props, forms, and event handling.
+
+Learning outcome: build responsive frontend pages and practice composing
+reusable React components.
+
 ### Week 02 - Backend Development
 
 Topics include Node.js and NPM, Express routing, MongoDB and Mongoose, REST API
@@ -66,9 +78,13 @@ preparation.
 Skill_Nexis_Internship/
 │
 ├── Week-01/
-│   └── Portfolio/
+│   ├── Portfolio/
+│   │   ├── index.html
+│   │   └── style.css
+│   └── React-Components/
 │       ├── index.html
-│       └── style.css
+│       ├── package.json
+│       └── src/
 ├── Week-02/
 │   ├── To-Do-List-REST-API/
 │   ├── User-Authentication-API/
